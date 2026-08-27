@@ -1,10 +1,15 @@
 ---
 author: Cecilia Valenzuela Agüí, Ugnė Stolz
-level: Intermediate
 date: 2024-06-12
 title: Visualizing BEAST2 results in R
-beastversion: 2.7.x
-
+beastversion_tutorial: 2.7.x
+workflow: Basic workflow
+status: current
+keywords:
+- visualization
+- R
+- tree visualization
+- phylodynamics
 ---
 
 
